@@ -37,11 +37,11 @@ Software Engineer | Open Source
 <!-- STATS:START -->
 | All Time | This Year |
 |---|---|
-| **119** repos | **6,326** commits |
-| **6,502** commits | **10** issues |
+| **119** repos | **6,447** commits |
+| **6,623** commits | **10** issues |
 | **180** issues | **26** PRs |
-| **217** PRs | **+527,547** lines added |
-| **80** stars | **-21,587** lines removed |
+| **217** PRs | **+492,134** lines added |
+| **80** stars | **-17,197** lines removed |
 | **11** contributed to | |
 <!-- STATS:END -->
 
