@@ -10,6 +10,7 @@ Software Engineer | Open Source
 
 ---
 
+- 🩺 Currently working **part-time** due to health reasons
 - Building with **AI agents**, **ZK proofs**, and **apps**
 - Background in **full stack dev**, **CTFs**, and **game dev**
 - Open source contributor
